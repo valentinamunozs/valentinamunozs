@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there! I'm Valentina 👋  
+I'm an aspiring Data Analyst passionate about turning raw data into actionable insights.  
 
-<!--
-**valentinamunozs/valentinamunozs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me  
+- 🎓 Currently completing the Google Data Analytics Certificate  
+- 📊 Skills: SQL, Tableau, Excel, R  
+- 🌱 Learning Python for data analysis  
+- 💡 Interested in analytics applied to health tech & social sciences
 
-Here are some ideas to get you started:
+## Portfolio  
+- [Bellabeat Case Study](https://github.com/valentinamunozs/BellaBeat-Case-Study) – Exploratory analysis of Fitbit data using SQL and Tableau.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ## Tools & Technologies  
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=MySQL&logoColor=white)  
+![Tableau](https://img.shields.io/badge/-Tableau-E97627?logo=Tableau&logoColor=white)  
+![Excel](https://img.shields.io/badge/-Excel-217346?logo=Microsoft-Excel&logoColor=white)  
+![R](https://img.shields.io/badge/-R-276DC3?logo=R&logoColor=white)  
+
